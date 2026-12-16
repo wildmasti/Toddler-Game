@@ -1,0 +1,334 @@
+{
+ "milo": [
+  {
+   "text": "Hee hee! Pat pat!",
+   "file": "voice/milo/hee-hee-pat-pat.mp3"
+  },
+  {
+   "text": "That feels nice!",
+   "file": "voice/milo/that-feels-nice.mp3"
+  },
+  {
+   "text": "Ooh, soft pats!",
+   "file": "voice/milo/ooh-soft-pats.mp3"
+  },
+  {
+   "text": "Boop! Ha ha!",
+   "file": "voice/milo/boop-ha-ha.mp3"
+  },
+  {
+   "text": "Ah... ah... achoo!",
+   "file": "voice/milo/ah-ah-achoo.mp3"
+  },
+  {
+   "text": "Hey, my nose!",
+   "file": "voice/milo/hey-my-nose.mp3"
+  },
+  {
+   "text": "Ha ha ha! That tickles!",
+   "file": "voice/milo/ha-ha-ha-that-tickles.mp3"
+  },
+  {
+   "text": "Hee hee hee! Stop, stop!",
+   "file": "voice/milo/hee-hee-hee-stop-stop.mp3"
+  },
+  {
+   "text": "Tickle tickle tickle!",
+   "file": "voice/milo/tickle-tickle-tickle.mp3"
+  },
+  {
+   "text": "Ouch! Hee hee!",
+   "file": "voice/milo/ouch-hee-hee.mp3"
+  },
+  {
+   "text": "My toes!",
+   "file": "voice/milo/my-toes.mp3"
+  },
+  {
+   "text": "Hop hop hop!",
+   "file": "voice/milo/hop-hop-hop.mp3"
+  },
+  {
+   "text": "High five!",
+   "file": "voice/milo/high-five.mp3"
+  },
+  {
+   "text": "Yeah! High five!",
+   "file": "voice/milo/yeah-high-five.mp3"
+  },
+  {
+   "text": "Whoa! Bonk! Hee hee!",
+   "file": "voice/milo/whoa-bonk-hee-hee.mp3"
+  },
+  {
+   "text": "Yaaawn... I'm sleepy. Take me to bed!",
+   "file": "voice/milo/yaaawn-i-m-sleepy-take-me-to-bed.mp3"
+  },
+  {
+   "text": "Yaaawn... play with me!",
+   "file": "voice/milo/yaaawn-play-with-me.mp3"
+  },
+  {
+   "text": "Oh! I'm awake! Hi hi!",
+   "file": "voice/milo/oh-i-m-awake-hi-hi.mp3"
+  },
+  {
+   "text": "Shh... sleeping... zzz",
+   "file": "voice/milo/shh-sleeping-zzz.mp3"
+  },
+  {
+   "text": "Mmm, crunchy apple!",
+   "file": "voice/milo/mmm-crunchy-apple.mp3"
+  },
+  {
+   "text": "Yummy banana!",
+   "file": "voice/milo/yummy-banana.mp3"
+  },
+  {
+   "text": "Crunch crunch! Carrot!",
+   "file": "voice/milo/crunch-crunch-carrot.mp3"
+  },
+  {
+   "text": "Glug glug! Milk!",
+   "file": "voice/milo/glug-glug-milk.mp3"
+  },
+  {
+   "text": "Pizza! My favourite!",
+   "file": "voice/milo/pizza-my-favourite.mp3"
+  },
+  {
+   "text": "Cake! Yum yum yum!",
+   "file": "voice/milo/cake-yum-yum-yum.mp3"
+  },
+  {
+   "text": "Hmm... green! Okay... yum!",
+   "file": "voice/milo/hmm-green-okay-yum.mp3"
+  },
+  {
+   "text": "Cookie! Nom nom nom!",
+   "file": "voice/milo/cookie-nom-nom-nom.mp3"
+  },
+  {
+   "text": "No thanks, I'm full!",
+   "file": "voice/milo/no-thanks-i-m-full.mp3"
+  },
+  {
+   "text": "Good night!",
+   "file": "voice/milo/good-night.mp3"
+  },
+  {
+   "text": "Good morning! I feel great!",
+   "file": "voice/milo/good-morning-i-feel-great.mp3"
+  },
+  {
+   "text": "Good morning... still a bit sleepy!",
+   "file": "voice/milo/good-morning-still-a-bit-sleepy.mp3"
+  },
+  {
+   "text": "Bubbles! Scrub scrub!",
+   "file": "voice/milo/bubbles-scrub-scrub.mp3"
+  },
+  {
+   "text": "I'm already clean!",
+   "file": "voice/milo/i-m-already-clean.mp3"
+  },
+  {
+   "text": "Splish splash! All clean!",
+   "file": "voice/milo/splish-splash-all-clean.mp3"
+  },
+  {
+   "text": "Brrr! Use the soap too!",
+   "file": "voice/milo/brrr-use-the-soap-too.mp3"
+  },
+  {
+   "text": "I'm hungry! Feed me!",
+   "file": "voice/milo/i-m-hungry-feed-me.mp3"
+  },
+  {
+   "text": "Tap the lamp for sleepy time.",
+   "file": "voice/milo/tap-the-lamp-for-sleepy-time.mp3"
+  },
+  {
+   "text": "Rub the soap on me, then shower!",
+   "file": "voice/milo/rub-the-soap-on-me-then-shower.mp3"
+  },
+  {
+   "text": "Talk to me!",
+   "file": "voice/milo/talk-to-me.mp3"
+  },
+  {
+   "text": "Hi! I'm Milo! Talk to me and I'll talk back!",
+   "file": "voice/milo/hi-i-m-milo-talk-to-me-and-i-ll-talk-back.mp3"
+  },
+  {
+   "text": "Hi! It's me, Milo!",
+   "file": "voice/milo/hi-it-s-me-milo.mp3"
+  }
+ ],
+ "lila": [
+  {
+   "text": "Hee hee! Pat pat!",
+   "file": "voice/lila/hee-hee-pat-pat.mp3"
+  },
+  {
+   "text": "That feels nice!",
+   "file": "voice/lila/that-feels-nice.mp3"
+  },
+  {
+   "text": "Ooh, soft pats!",
+   "file": "voice/lila/ooh-soft-pats.mp3"
+  },
+  {
+   "text": "Boop! Ha ha!",
+   "file": "voice/lila/boop-ha-ha.mp3"
+  },
+  {
+   "text": "Ah... ah... achoo!",
+   "file": "voice/lila/ah-ah-achoo.mp3"
+  },
+  {
+   "text": "Hey, my nose!",
+   "file": "voice/lila/hey-my-nose.mp3"
+  },
+  {
+   "text": "Ha ha ha! That tickles!",
+   "file": "voice/lila/ha-ha-ha-that-tickles.mp3"
+  },
+  {
+   "text": "Hee hee hee! Stop, stop!",
+   "file": "voice/lila/hee-hee-hee-stop-stop.mp3"
+  },
+  {
+   "text": "Tickle tickle tickle!",
+   "file": "voice/lila/tickle-tickle-tickle.mp3"
+  },
+  {
+   "text": "Ouch! Hee hee!",
+   "file": "voice/lila/ouch-hee-hee.mp3"
+  },
+  {
+   "text": "My toes!",
+   "file": "voice/lila/my-toes.mp3"
+  },
+  {
+   "text": "Hop hop hop!",
+   "file": "voice/lila/hop-hop-hop.mp3"
+  },
+  {
+   "text": "High five!",
+   "file": "voice/lila/high-five.mp3"
+  },
+  {
+   "text": "Yeah! High five!",
+   "file": "voice/lila/yeah-high-five.mp3"
+  },
+  {
+   "text": "Whoa! Bonk! Hee hee!",
+   "file": "voice/lila/whoa-bonk-hee-hee.mp3"
+  },
+  {
+   "text": "Yaaawn... I'm sleepy. Take me to bed!",
+   "file": "voice/lila/yaaawn-i-m-sleepy-take-me-to-bed.mp3"
+  },
+  {
+   "text": "Yaaawn... play with me!",
+   "file": "voice/lila/yaaawn-play-with-me.mp3"
+  },
+  {
+   "text": "Oh! I'm awake! Hi hi!",
+   "file": "voice/lila/oh-i-m-awake-hi-hi.mp3"
+  },
+  {
+   "text": "Shh... sleeping... zzz",
+   "file": "voice/lila/shh-sleeping-zzz.mp3"
+  },
+  {
+   "text": "Mmm, crunchy apple!",
+   "file": "voice/lila/mmm-crunchy-apple.mp3"
+  },
+  {
+   "text": "Yummy banana!",
+   "file": "voice/lila/yummy-banana.mp3"
+  },
+  {
+   "text": "Crunch crunch! Carrot!",
+   "file": "voice/lila/crunch-crunch-carrot.mp3"
+  },
+  {
+   "text": "Glug glug! Milk!",
+   "file": "voice/lila/glug-glug-milk.mp3"
+  },
+  {
+   "text": "Pizza! My favourite!",
+   "file": "voice/lila/pizza-my-favourite.mp3"
+  },
+  {
+   "text": "Cake! Yum yum yum!",
+   "file": "voice/lila/cake-yum-yum-yum.mp3"
+  },
+  {
+   "text": "Hmm... green! Okay... yum!",
+   "file": "voice/lila/hmm-green-okay-yum.mp3"
+  },
+  {
+   "text": "Cookie! Nom nom nom!",
+   "file": "voice/lila/cookie-nom-nom-nom.mp3"
+  },
+  {
+   "text": "No thanks, I'm full!",
+   "file": "voice/lila/no-thanks-i-m-full.mp3"
+  },
+  {
+   "text": "Good night!",
+   "file": "voice/lila/good-night.mp3"
+  },
+  {
+   "text": "Good morning! I feel great!",
+   "file": "voice/lila/good-morning-i-feel-great.mp3"
+  },
+  {
+   "text": "Good morning... still a bit sleepy!",
+   "file": "voice/lila/good-morning-still-a-bit-sleepy.mp3"
+  },
+  {
+   "text": "Bubbles! Scrub scrub!",
+   "file": "voice/lila/bubbles-scrub-scrub.mp3"
+  },
+  {
+   "text": "I'm already clean!",
+   "file": "voice/lila/i-m-already-clean.mp3"
+  },
+  {
+   "text": "Splish splash! All clean!",
+   "file": "voice/lila/splish-splash-all-clean.mp3"
+  },
+  {
+   "text": "Brrr! Use the soap too!",
+   "file": "voice/lila/brrr-use-the-soap-too.mp3"
+  },
+  {
+   "text": "I'm hungry! Feed me!",
+   "file": "voice/lila/i-m-hungry-feed-me.mp3"
+  },
+  {
+   "text": "Tap the lamp for sleepy time.",
+   "file": "voice/lila/tap-the-lamp-for-sleepy-time.mp3"
+  },
+  {
+   "text": "Rub the soap on me, then shower!",
+   "file": "voice/lila/rub-the-soap-on-me-then-shower.mp3"
+  },
+  {
+   "text": "Talk to me!",
+   "file": "voice/lila/talk-to-me.mp3"
+  },
+  {
+   "text": "Hi! I'm Lila! Talk to me and I'll talk back!",
+   "file": "voice/lila/hi-i-m-lila-talk-to-me-and-i-ll-talk-back.mp3"
+  },
+  {
+   "text": "Hi! It's me, Lila!",
+   "file": "voice/lila/hi-it-s-me-lila.mp3"
+  }
+ ]
+}
